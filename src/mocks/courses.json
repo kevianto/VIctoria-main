@@ -1,0 +1,161 @@
+[
+  {
+    "id": "course_cs101",
+    "slug": "computer-science-fundamentals",
+    "title": "Computer Science Fundamentals",
+    "shortDescription": "Master the core concepts of computer science including algorithms, data structures, and programming paradigms.",
+    "description": "This comprehensive course provides a solid foundation in computer science principles. You'll explore fundamental algorithms, learn about various data structures, understand computational complexity, and gain hands-on experience with multiple programming paradigms. Perfect for beginners and those looking to strengthen their CS fundamentals.",
+    "price": 50000,
+    "currency": "KES",
+    "duration": "12 weeks",
+    "thumbnail": "/images/cs-fundamentals.jpg",
+    "category": "Computer Science",
+    "units": [
+      {
+        "code": "CS101-U1",
+        "title": "Introduction to Algorithms"
+      },
+      {
+        "code": "CS101-U2",
+        "title": "Data Structures"
+      },
+      {
+        "code": "CS101-U3",
+        "title": "Programming Paradigms"
+      },
+      {
+        "code": "CS101-U4",
+        "title": "Computational Complexity"
+      }
+    ],
+    "howToEnrollNotes": "Pay 20% upfront to secure your spot. Full payment due before course start."
+  },
+  {
+    "id": "course_cs102",
+    "slug": "computer-science-fundamentals",
+    "title": "Computer Science Fundamentals",
+    "shortDescription": "Master the core concepts of computer science including algorithms, data structures, and programming paradigms.",
+    "description": "This comprehensive course provides a solid foundation in computer science principles. You'll explore fundamental algorithms, learn about various data structures, understand computational complexity, and gain hands-on experience with multiple programming paradigms. Perfect for beginners and those looking to strengthen their CS fundamentals.",
+    "price": 50000,
+    "currency": "KES",
+    "duration": "12 weeks",
+    "thumbnail": "/images/cs-fundamentals.jpg",
+    "category": "Computer Science",
+    "units": [
+      {
+        "code": "CS101-U1",
+        "title": "Introduction to Algorithms"
+      },
+      {
+        "code": "CS101-U2",
+        "title": "Data Structures"
+      },
+      {
+        "code": "CS101-U3",
+        "title": "Programming Paradigms"
+      },
+      {
+        "code": "CS101-U4",
+        "title": "Computational Complexity"
+      }
+    ],
+    "howToEnrollNotes": "Pay 20% upfront to secure your spot. Full payment due before course start."
+  },
+  {
+    "id": "course_web201",
+    "slug": "modern-web-development",
+    "title": "Modern Web Development",
+    "shortDescription": "Build dynamic, responsive web applications using the latest technologies including React, TypeScript, and Node.js.",
+    "description": "Dive into the world of modern web development with this hands-on course. Learn to build full-stack applications using React for the frontend, Node.js for the backend, and TypeScript for type-safe code. Master responsive design, API integration, authentication, and deployment strategies. By the end of this course, you'll be able to create professional-grade web applications.",
+    "price": 75000,
+    "currency": "KES",
+    "duration": "16 weeks",
+    "thumbnail": "/images/web-dev.jpg",
+    "category": "Web Development",
+    "units": [
+      {
+        "code": "WEB201-U1",
+        "title": "HTML, CSS & JavaScript Mastery"
+      },
+      {
+        "code": "WEB201-U2",
+        "title": "React & TypeScript"
+      },
+      {
+        "code": "WEB201-U3",
+        "title": "Backend Development with Node.js"
+      },
+      {
+        "code": "WEB201-U4",
+        "title": "Full-Stack Project"
+      }
+    ],
+    "howToEnrollNotes": "Early bird discount available! Pay 20% now to enroll."
+  },
+  {
+    "id": "course_data301",
+    "slug": "data-science-analytics",
+    "title": "Data Science & Analytics",
+    "shortDescription": "Learn data analysis, visualization, machine learning, and statistical modeling to extract insights from data.",
+    "description": "Transform raw data into actionable insights with this comprehensive data science course. Learn Python for data analysis, master visualization libraries, understand statistical modeling, and build machine learning models. Work on real-world datasets and develop a portfolio of data science projects. Ideal for aspiring data scientists and analysts.",
+    "price": 85000,
+    "currency": "KES",
+    "duration": "20 weeks",
+    "thumbnail": "/images/data-science.jpg",
+    "category": "Data Science",
+    "units": [
+      {
+        "code": "DATA301-U1",
+        "title": "Python for Data Science"
+      },
+      {
+        "code": "DATA301-U2",
+        "title": "Statistical Analysis"
+      },
+      {
+        "code": "DATA301-U3",
+        "title": "Machine Learning Fundamentals"
+      },
+      {
+        "code": "DATA301-U4",
+        "title": "Data Visualization"
+      },
+      {
+        "code": "DATA301-U5",
+        "title": "Capstone Project"
+      }
+    ],
+    "howToEnrollNotes": "Limited seats available. Secure yours with a 20% deposit."
+  },
+  {
+    "id": "course_mobile401",
+    "slug": "mobile-app-development",
+    "title": "Mobile App Development",
+    "shortDescription": "Create native mobile applications for iOS and Android using React Native and modern mobile development practices.",
+    "description": "Enter the mobile development ecosystem with this practical course focused on React Native. Learn to build cross-platform mobile applications that run on both iOS and Android. Master mobile UI/UX patterns, native device features, push notifications, offline storage, and app store deployment. Build a complete mobile app from concept to launch.",
+    "price": 70000,
+    "currency": "KES",
+    "duration": "14 weeks",
+    "thumbnail": "/images/mobile-dev.jpg",
+    "category": "Mobile Development",
+    "units": [
+      {
+        "code": "MOB401-U1",
+        "title": "React Native Fundamentals"
+      },
+      {
+        "code": "MOB401-U2",
+        "title": "Mobile UI/UX Design"
+      },
+      {
+        "code": "MOB401-U3",
+        "title": "Native Features & APIs"
+      },
+      {
+        "code": "MOB401-U4",
+        "title": "App Deployment & Publishing"
+      }
+    ],
+    "howToEnrollNotes": "Start building mobile apps today. Enroll with just 20% down payment."
+  }
+]
