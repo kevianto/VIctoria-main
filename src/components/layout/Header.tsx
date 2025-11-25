@@ -24,6 +24,7 @@ export const Header = () => {
         <Link to="/" className="flex items-center gap-2 font-bold text-xl font-heading">
           <img src={logo} alt="Victoria International University of Africa Logo" className="h-16 w-16 object-contain rounded-full" />
 
+
           <span className="hidden sm:inline-block">Victoria International University of Africa</span>
           <span className="sm:hidden">VIU</span>
         </Link>

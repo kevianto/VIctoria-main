@@ -2,6 +2,7 @@ import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Calendar, Clock, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
 
 export default function News() {
   const newsArticles = [
@@ -96,7 +97,7 @@ export default function News() {
       {/* News Grid */}
       <section className="py-16 md:py-24">
         <div className="container">
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {newsArticles.map((article) => (
               <Card key={article.id} className="h-full flex flex-col hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
                 {article.image && (
@@ -155,10 +156,10 @@ export default function News() {
                 and exclusive offers directly in your inbox.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto pt-4">
-                <input
+                <Input
                   type="email"
                   placeholder="Enter your email"
-                  className="flex-1 px-4 py-2 rounded-lg border border-border bg-background"
+                  className="flex-1"
                 />
                 <Button>Subscribe</Button>
               </div>
